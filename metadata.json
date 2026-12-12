@@ -1,0 +1,10 @@
+{
+  "name": "Remix UEC Life — University of East Capital",
+  "description": "Mobile campus companion app for University of East Capital, Faculty of Computer Science \u0026 Information Technology.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
